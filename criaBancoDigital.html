@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Cliente</title>
+    <style>
+       body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f2f2;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    width: 320px;
+}
+
+label {
+    font-weight: bold;
+    color: #555;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.25s;
+}
+
+button:hover {
+    background: #005fcc;
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #007bff;
+}
+    </style>
+</head>
+
+<body>
+    <h1>Cadastro de Cliente</h1>
+
+    <form id="formCliente">
+        <label>CPF:</label>
+        <input type="text" id="cpf" name="cpf">
+        <br><br>
+
+        <label>Nome:</label>
+        <input type="text" id="nome" name="nome">
+        <br><br>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <div id="message"></div>
+
+    <script src="./criaBancoDigital.js"></script>
+</body>
+
+</html>
